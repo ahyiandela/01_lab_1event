@@ -1,0 +1,11 @@
+D:\Account Registration\Account Registration\obj\Debug\Account Registration.csproj.AssemblyReference.cache
+D:\Account Registration\Account Registration\obj\Debug\Account_Registration.FrmRegistraion.resources
+D:\Account Registration\Account Registration\obj\Debug\Account_Registration.Properties.Resources.resources
+D:\Account Registration\Account Registration\obj\Debug\Account Registration.csproj.GenerateResource.cache
+D:\Account Registration\Account Registration\obj\Debug\Account Registration.csproj.CoreCompileInputs.cache
+D:\Account Registration\Account Registration\bin\Debug\Account Registration.exe.config
+D:\Account Registration\Account Registration\bin\Debug\Account Registration.exe
+D:\Account Registration\Account Registration\bin\Debug\Account Registration.pdb
+D:\Account Registration\Account Registration\obj\Debug\Account_Registration.FrmConfirm.resources
+D:\Account Registration\Account Registration\obj\Debug\Account Registration.exe
+D:\Account Registration\Account Registration\obj\Debug\Account Registration.pdb
